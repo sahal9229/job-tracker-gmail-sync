@@ -1,0 +1,14 @@
+# Local Python environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Google OAuth & Service Account secrets (never commit)
+credentials.json
+token.json
+*service-account*.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
